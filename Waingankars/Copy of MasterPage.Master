@@ -1,0 +1,77 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="Waingankars.MasterPage" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="act" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>Waingankars</title>
+    <!-- Individual YUI CSS files -->  
+    <link rel="stylesheet" type="text/css" href="css/container.css" /> 
+    <link rel="Stylesheet" type="text/css" href="css/main.css" />
+    <!-- Individual YUI JS files -->  
+        
+    <script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/yahoo/yahoo-min.js"></script>  
+    <script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/dom/dom-min.js"></script>  
+    <script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/event/event-min.js"></script>  
+    <script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/animation/animation-min.js"></script>  
+    <script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/dragdrop/dragdrop-min.js"></script>  
+    <script type="text/javascript" src="http://yui.yahooapis.com/2.8.1/build/container/container-min.js"></script>  
+    
+    <style type="text/css">
+    .WaterMark
+    {
+    	color:Gray;
+    }
+    </style>
+</head>
+<body style="margin: 0 0 0 0;">
+    <form id="form1" runat="server">
+    <act:ToolkitScriptManager ID="ToolkitScriptManager1" runat="server">
+    </act:ToolkitScriptManager>
+    
+        <table width="100%">
+            <tr>
+                <td align="center">
+                    <asp:Label ID="Label1" Font-Bold="True" Font-Size="40pt" runat="server" 
+                        Text="#*********s"></asp:Label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <table>
+                        <tr>
+                            <td>
+                                <asp:LinkButton ID="LinkButton1" PostBackUrl="~/ChatRoom.aspx" runat="server">ChatRoom</asp:LinkButton>
+                    
+                            </td>
+                            <td>
+                                <asp:LinkButton ID="LinkButton2" PostBackUrl="~/Calendar.aspx" runat="server">Calendar</asp:LinkButton>
+                            </td>                            
+                            <td>
+                                <asp:LinkButton ID="LinkButton3" PostBackUrl="~/Photos.aspx" runat="server">Photos</asp:LinkButton>
+                            </td>
+                            <td>
+                                <asp:LinkButton ID="LinkButton4" PostBackUrl="~/MessageBoard.aspx" runat="server">Witter</asp:LinkButton>
+                            </td>
+                            <td>
+                                <asp:LinkButton ID="lbLogout" runat="server" onclick="lbLogout_Click">Logout</asp:LinkButton>
+                            </td>
+                        </tr>
+                    </table>
+                    
+                </td>
+                
+            </tr>
+            <tr>
+                <td>
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>        
+        </table>    
+    </form>
+</body>
+</html>

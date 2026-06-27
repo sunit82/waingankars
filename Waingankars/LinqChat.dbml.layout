@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="LinqChat">
+  <DataContextMoniker Name="/LinqChatDataContext" />
+  <nestedChildShapes>
+    <classShape Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" absoluteBounds="2.875, 3.375, 2, 1.9178898111979166">
+      <DataClassMoniker Name="/LinqChatDataContext/aspnet_User" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7619e5f2-1d30-4884-91ab-c1cc39bf54b6" absoluteBounds="2.89, 3.835, 1.9700000000000002, 1.3578898111979165" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d9cc3178-b964-42aa-bee6-9e9cb4481747" absoluteBounds="3, 0.5, 2, 1.0961531575520833">
+      <DataClassMoniker Name="/LinqChatDataContext/Room" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bd70d970-680e-40d8-9b22-dbec85695953" absoluteBounds="3.015, 0.96, 1.9700000000000002, 0.53615315755208326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d47b7040-8d3f-4024-924d-fdac903a414a" absoluteBounds="5.625, 6.125, 2, 1.26050048828125">
+      <DataClassMoniker Name="/LinqChatDataContext/PrivateMessage" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0ff8a2a5-6f7c-4cb6-9265-aea7b8d6b69d" absoluteBounds="5.6400000000000006, 6.585, 1.9700000000000002, 0.70050048828125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(3.875 : 5.29288981119792); (3.875 : 6.75525024414063); (5.625 : 6.75525024414063)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/LinqChatDataContext/aspnet_User/aspnet_User_PrivateMessage" />
+      <nodes>
+        <classShapeMoniker Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" />
+        <classShapeMoniker Id="d47b7040-8d3f-4024-924d-fdac903a414a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.4062525 : 5.29288981119792); (4.4062525 : 6.40887262207031); (5.625 : 6.40887262207031)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/LinqChatDataContext/aspnet_User/aspnet_User_PrivateMessage1" />
+      <nodes>
+        <classShapeMoniker Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" />
+        <classShapeMoniker Id="d47b7040-8d3f-4024-924d-fdac903a414a" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="cb18fede-ba77-44fd-aebd-a2a9858325d9" absoluteBounds="0.5, 1.625, 2, 4.21875244140625">
+      <DataClassMoniker Name="/LinqChatDataContext/aspnet_Membership" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e0f75605-05a9-4aa2-aa31-bf6cba54a6f2" absoluteBounds="0.51500000000000012, 2.085, 1.9700000000000002, 3.65875244140625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.875 : 4.33394490559896); (2.5 : 4.33394490559896)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/LinqChatDataContext/aspnet_User/aspnet_User_aspnet_Membership" />
+      <nodes>
+        <classShapeMoniker Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" />
+        <classShapeMoniker Id="cb18fede-ba77-44fd-aebd-a2a9858325d9" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="9c636af3-fbea-443a-b122-bdf92a3c4b77" absoluteBounds="5.625, 3.75, 2, 1.26050048828125">
+      <DataClassMoniker Name="/LinqChatDataContext/LoggedInUser" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9090ff32-b41e-4fc5-b5a9-ee6c21a878be" absoluteBounds="5.64, 4.21, 1.9700000000000002, 0.70050048828125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5 : 1.59615315755208); (5.375 : 1.97115315755208); (5.375 : 3.375); (5.25 : 3.375); (5.625 : 3.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/LinqChatDataContext/Room/Room_LoggedInUser" />
+      <nodes>
+        <classShapeMoniker Id="d9cc3178-b964-42aa-bee6-9e9cb4481747" />
+        <classShapeMoniker Id="9c636af3-fbea-443a-b122-bdf92a3c4b77" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.875 : 4.41150274414063); (5.625 : 4.41150274414063)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LinqChatDataContext/aspnet_User/aspnet_User_LoggedInUser" />
+      <nodes>
+        <classShapeMoniker Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" />
+        <classShapeMoniker Id="9c636af3-fbea-443a-b122-bdf92a3c4b77" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="d1406fca-2c82-4ecf-aa37-dc5a11ea6d9a" absoluteBounds="7.875, 0.875, 2, 1.9178898111979166">
+      <DataClassMoniker Name="/LinqChatDataContext/Message" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1d1fff28-02d9-47de-b086-8d01f23120f8" absoluteBounds="7.89, 1.335, 1.9700000000000002, 1.3578898111979165" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5 : 1.20432407877604); (7.875 : 1.20432407877604)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LinqChatDataContext/Room/Room_Message" />
+      <nodes>
+        <classShapeMoniker Id="d9cc3178-b964-42aa-bee6-9e9cb4481747" />
+        <classShapeMoniker Id="d1406fca-2c82-4ecf-aa37-dc5a11ea6d9a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.875 : 3.53125); (5.32291666666667 : 3.53125 : JumpStart); (5.48958333333333 : 3.53125 : JumpEnd); (8.26041416666667 : 3.53125 : JumpStart); (8.42708083333333 : 3.53125 : JumpEnd); (8.875 : 3.53125); (8.875 : 2.79288981119792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LinqChatDataContext/aspnet_User/aspnet_User_Message" />
+      <nodes>
+        <classShapeMoniker Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" />
+        <classShapeMoniker Id="d1406fca-2c82-4ecf-aa37-dc5a11ea6d9a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.875 : 5.18294514973958); (8.3437475 : 5.18294514973958); (8.3437475 : 2.79288981119792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LinqChatDataContext/aspnet_User/aspnet_User_Message1" />
+      <nodes>
+        <classShapeMoniker Id="4c9fc4e9-9d76-4a80-99d3-1ae9acdf3416" />
+        <classShapeMoniker Id="d1406fca-2c82-4ecf-aa37-dc5a11ea6d9a" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

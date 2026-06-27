@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+    <siteMapNode url="~/Login.aspx" title="Waingankars"  description="...meet thy family">
+        <siteMapNode url="~/ChatRoom.aspx" title="Chat Room"  description="Be connected online..." />
+        <siteMapNode url="~/Calendar.aspx" title="Calendar"  description="Track family B'days, Events an more..." />
+        <siteMapNode url="~/Photos.aspx" title="Photos"  description="Keeping memories alive..." />
+        <siteMapNode url="~/MessageBoard.aspx" title="Message Board"  description="Jus say it.." />
+      
+    </siteMapNode>
+</siteMap>
